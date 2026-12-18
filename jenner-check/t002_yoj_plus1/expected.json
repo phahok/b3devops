@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T04:20:12.612872Z",
+  "_captured_run_id": "r_a7d651f56927480da9c219b2c1f7b7f2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set PUBLIC.HMEQ has 6 observations and 10 variables.",
+    "NOTE: There were 6 observations read from the data set PUBLIC.HMEQ.",
+    "NOTE: The data set PUBLIC.HMEQ_TRATADA has 6 observations and 10 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

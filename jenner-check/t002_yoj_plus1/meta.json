@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_yoj_plus1",
+  "source_file": "DataPreparation.sas",
+  "source_blob_sha": "e01a8be5a8cd27c601d1a24e4f62e8ec58130b70",
+  "source_commit": "72e0a66a7fbeea66a5f2b712506321342617e573",
+  "notes": "YOJ+1 DATA step; CAS setup/promote removed; 6-row mock input in autoexec"
+}

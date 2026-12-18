@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_scoring_hmeq",
+  "source_file": "Scoring.sas",
+  "source_blob_sha": "0d6a2b61fa2fc792c4bdfa66432de2d24e74c120",
+  "source_commit": "72e0a66a7fbeea66a5f2b712506321342617e573",
+  "notes": "Decision-tree scoring DATA step; CAS setup/promote removed; 12-row mock input in autoexec"
+}
